@@ -67,6 +67,25 @@ const profile = {
         "JavaScript",
       ],
     },
+    {
+      type: "Full-Time",
+      title: "Video Data Annotator (Robotics AI)",
+      organization: "Tech Mahindra    [ Sep 2026 - Present ]",
+ description: [
+    "Annotated frame-by-frame robotics video footage for Google, labeling actions, objects, and interactions to build high-precision AI/ML training datasets.",
+    "Maintained strict accuracy and consistency across complex object-tracking tasks while adhering to evolving project guidelines.",
+    "Flagged edge-case scenarios and integrated QA feedback to continuously refine model data quality.",
+    "Consistently met daily turnaround targets and collaborated with team leads on quality audits and guideline updates."
+  ],
+      technologies: [
+        "Video Annotation",
+        "Object Tracking",
+        "Computer Vision",
+        "AI/ML Datasets",
+        "Quality Assurance",
+        "Edge-Case Analysis",
+      ],
+    },
   ],
 };
 

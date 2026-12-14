@@ -36,12 +36,26 @@ function Experience() {
 
                   <h3>{experience.title}</h3>
 
-                  <h4>{experience.organization}</h4>
+                  <h4>
+                    {experience.organization}
+                  </h4>
 
-                  <p className="experience-description">
+                  {/* <p className="experience-description">
                     {experience.description}
-                  </p>
+                  </p> */}
 
+                  {Array.isArray(experience.description) ? (
+                  <ul className="experience-list">
+                    {experience.description.map((point, index) => (
+                      <li key={index} className="experience-description">
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="experience-description">{experience.description}</p>
+                )}
+{/* ---------------------------------------------------------------------- */}
                   <div className="experience-technologies">
                     {experience.technologies.map((technology) => (
                       <span key={technology}>
