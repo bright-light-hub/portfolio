@@ -885,7 +885,7 @@ main section h1 {
 .hero-person {
   position: relative;
 
-  z-index: 5;
+  z-index: 10;
 
   width: auto;
 
